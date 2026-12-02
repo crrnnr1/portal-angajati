@@ -4029,20 +4029,6 @@
                     "end": "2027-06-14"
                 }
             ]
-        },
-        {
-            "id": "emp_1795691200007_h2c1c",
-            "name": "Caniuca Voica",
-            "functie": "Infirmieră",
-            "cnp": "",
-            "cuvenit": 21,
-            "years": {
-                "2026": {},
-                "2027": {
-                    "reportat": 0
-                }
-            },
-            "intervals": []
         }
     ],
     "overlapRules": {
@@ -4474,6 +4460,21 @@
             "years": {},
             "intervals": [],
             "deletedAt": "2026-10-10T04:34:38.937Z"
+        },
+        {
+            "id": "emp_1795691200007_h2c1c",
+            "name": "Caniuca Voica",
+            "functie": "Infirmieră",
+            "cnp": "",
+            "cuvenit": 21,
+            "years": {
+                "2026": {},
+                "2027": {
+                    "reportat": 0
+                }
+            },
+            "intervals": [],
+            "deletedAt": "2026-12-02T10:22:18.781Z"
         }
     ]
 }
