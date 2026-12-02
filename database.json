@@ -2783,7 +2783,14 @@
             "functie": "Infirmieră",
             "cnp": "2820913351579",
             "cuvenit": 35,
-            "intervals": [],
+            "intervals": [
+                {
+                    "id": "int_1796204781460_j1fh",
+                    "start": "2027-03-22",
+                    "end": "2027-03-31",
+                    "days": 8
+                }
+            ],
             "years": {
                 "2026": {},
                 "2027": {
