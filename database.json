@@ -3398,7 +3398,14 @@
             "functie": "Sef centru",
             "cnp": "2670426352638",
             "cuvenit": 35,
-            "intervals": [],
+            "intervals": [
+                {
+                    "id": "int_1796206875045_49pi",
+                    "start": "2027-07-01",
+                    "end": "2027-07-14",
+                    "days": 10
+                }
+            ],
             "years": {
                 "2026": {},
                 "2027": {
