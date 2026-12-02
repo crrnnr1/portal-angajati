@@ -3388,7 +3388,14 @@
             "functie": "Kinetoterapeut",
             "cnp": "1820406351598",
             "cuvenit": 35,
-            "intervals": [],
+            "intervals": [
+                {
+                    "id": "int_1796200779444_4op6",
+                    "start": "2027-03-22",
+                    "end": "2027-03-26",
+                    "days": 5
+                }
+            ],
             "years": {
                 "2027": {
                     "cuvenit": 35
