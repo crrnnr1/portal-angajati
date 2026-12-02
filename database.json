@@ -3328,7 +3328,14 @@
             "functie": "Munc. Intret",
             "cnp": "1821208351570",
             "cuvenit": 32,
-            "intervals": [],
+            "intervals": [
+                {
+                    "id": "int_1796209133965_bzwr",
+                    "start": "2027-11-16",
+                    "end": "2027-11-30",
+                    "days": 10
+                }
+            ],
             "years": {
                 "2026": {},
                 "2027": {
