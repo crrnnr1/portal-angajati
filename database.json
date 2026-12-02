@@ -3664,7 +3664,7 @@
     ],
     "overlapRules": {
         "Asist. Med.": 2,
-        "Infirmieră": 3,
+        "Infirmieră": 4,
         "Instr. Ergo.": 2,
         "Teh as. soc": 1,
         "Lucr. Soc": 1,
@@ -3679,7 +3679,9 @@
         "Insp. Spec. finan. Cont.": 1,
         "Kinetoterapeut": 1,
         "Insp. Spec. Res. Umane": 1,
-        "Șofer": 1
+        "Șofer": 1,
+        "Medic": 1,
+        "Registrator": 1
     },
     "mobileVisibleCategories": [
         "Asist. Med.",
