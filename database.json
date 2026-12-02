@@ -3004,7 +3004,8 @@
             "years": {
                 "2026": {},
                 "2027": {
-                    "cuvenit": 35
+                    "cuvenit": 35,
+                    "reportat": 0
                 }
             },
             "leaves": [
