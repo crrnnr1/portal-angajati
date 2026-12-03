@@ -1275,7 +1275,14 @@
             "functie": "Instr. Ergo.",
             "cnp": "2610319352646",
             "cuvenit": 35,
-            "intervals": [],
+            "intervals": [
+                {
+                    "id": "int_1796280677501_mazi",
+                    "start": "2027-11-16",
+                    "end": "2027-11-29",
+                    "days": 10
+                }
+            ],
             "years": {
                 "2026": {},
                 "2027": {
