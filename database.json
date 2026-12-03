@@ -3357,14 +3357,7 @@
             "functie": "Spalatoreasa",
             "cnp": "2810717351582",
             "cuvenit": 35,
-            "intervals": [
-                {
-                    "id": "int_1796278891199_exuc",
-                    "start": "2027-07-15",
-                    "end": "2027-07-21",
-                    "days": 5
-                }
-            ],
+            "intervals": [],
             "years": {
                 "2026": {},
                 "2027": {
@@ -4541,7 +4534,8 @@
         "int_1796202361395_s71p",
         "int_1796202374181_ejl6",
         "int_1796217177678_lmln",
-        "int_1796201911255_dj2x"
+        "int_1796201911255_dj2x",
+        "int_1796278891199_exuc"
     ],
     "pontaj": {
         "globalEmployees": {
