@@ -3357,7 +3357,14 @@
             "functie": "Spalatoreasa",
             "cnp": "2810717351582",
             "cuvenit": 35,
-            "intervals": [],
+            "intervals": [
+                {
+                    "id": "int_1796278937115_h22s",
+                    "start": "2027-08-11",
+                    "end": "2027-08-24",
+                    "days": 10
+                }
+            ],
             "years": {
                 "2026": {},
                 "2027": {
