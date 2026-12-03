@@ -10424,8 +10424,8 @@
             },
             "husanu luminita": {
                 "name": "Husanu Luminita",
-                "totalCo": 50,
-                "totalZlp": 13,
+                "totalCo": 53,
+                "totalZlp": 14,
                 "cuvenit": 93,
                 "zlpCuvenit": 7,
                 "monthly": {
@@ -10563,8 +10563,8 @@
                     },
                     "Noiembrie 2026": {
                         "CIAPAD": {
-                            "co": 0,
-                            "zlp": 0
+                            "co": 3,
+                            "zlp": 1
                         }
                     },
                     "Decembrie 2026": {
@@ -10576,14 +10576,14 @@
                 },
                 "functie": "Sef centru",
                 "centru": "CIAPAD",
-                "_displayCo": 34,
-                "_displayZlp": 6,
+                "_displayCo": 37,
+                "_displayZlp": 7,
                 "zlpAlteCentre": 0,
                 "zlpSpeciale": 0
             },
             "bustescu radu emanuela paula": {
                 "name": "Bustescu Radu Emanuela Paula",
-                "totalCo": 50,
+                "totalCo": 51,
                 "totalZlp": 14,
                 "cuvenit": 37,
                 "zlpCuvenit": 7,
@@ -10722,7 +10722,7 @@
                     },
                     "Noiembrie 2026": {
                         "CIAPAD": {
-                            "co": 0,
+                            "co": 1,
                             "zlp": 0
                         }
                     },
@@ -10735,7 +10735,7 @@
                 },
                 "functie": "Asist. social",
                 "centru": "CIAPAD",
-                "_displayCo": 26,
+                "_displayCo": 27,
                 "_displayZlp": 7,
                 "zlpAlteCentre": 0,
                 "zlpSpeciale": 0
