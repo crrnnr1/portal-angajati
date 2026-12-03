@@ -5391,7 +5391,7 @@
             "văcariu ioan": {
                 "name": "Văcariu Ioan",
                 "totalCo": 25,
-                "totalZlp": 3,
+                "totalZlp": 6,
                 "cuvenit": 25,
                 "zlpCuvenit": 7,
                 "monthly": {
@@ -5428,14 +5428,14 @@
                     "Decembrie 2026": {
                         "CCPAD": {
                             "co": 4,
-                            "zlp": 0
+                            "zlp": 3
                         }
                     }
                 },
                 "functie": "Infirmieră",
                 "centru": "CCPAD",
                 "_displayCo": 25,
-                "_displayZlp": 3,
+                "_displayZlp": 6,
                 "zlpAlteCentre": 1,
                 "zlpSpeciale": 0
             },
@@ -5492,7 +5492,7 @@
             },
             "hota valentina": {
                 "name": "Hota Valentina",
-                "totalCo": 15,
+                "totalCo": 20,
                 "totalZlp": 6,
                 "cuvenit": 20,
                 "zlpCuvenit": 7,
@@ -5529,14 +5529,14 @@
                     },
                     "Decembrie 2026": {
                         "CCPAD": {
-                            "co": 0,
+                            "co": 5,
                             "zlp": 0
                         }
                     }
                 },
                 "functie": "Infirmieră",
                 "centru": "CCPAD",
-                "_displayCo": 15,
+                "_displayCo": 20,
                 "_displayZlp": 6,
                 "zlpAlteCentre": 1,
                 "zlpSpeciale": 0
@@ -5595,7 +5595,7 @@
             "șoman florin": {
                 "name": "Șoman Florin",
                 "totalCo": 16,
-                "totalZlp": 3,
+                "totalZlp": 6,
                 "cuvenit": 16,
                 "zlpCuvenit": 7,
                 "monthly": {
@@ -5632,14 +5632,14 @@
                     "Decembrie 2026": {
                         "CCPAD": {
                             "co": 0,
-                            "zlp": 0
+                            "zlp": 3
                         }
                     }
                 },
                 "functie": "Infirmieră",
                 "centru": "CCPAD",
                 "_displayCo": 16,
-                "_displayZlp": 3,
+                "_displayZlp": 6,
                 "zlpAlteCentre": 1,
                 "zlpSpeciale": 0
             },
